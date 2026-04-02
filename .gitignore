@@ -1,0 +1,17 @@
+*.class
+*.jar
+*.exe
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.log
+target/
+build/
+.gradle/
+*.iml
+.classpath
+.project
+.settings/
+.env
+.env.local

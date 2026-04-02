@@ -1,0 +1,31 @@
+public -> pode ser acessado por qualquer classe
+protected -> pode ser acessado por classes filhas do mesmo pacote
+private -> so pode ser acessado pela classe
+
+
+variáveis primitivas -> int, float, double, boolean (primeira letra minúscula)
+variáveis complexas -> String, Integer, Double, Boolean, List, ArrayList
+
+
+Memoria de baixo nível -> Aloca memoria (malloc, calloc, realoco), free
+
+Garbage Collector (Coletor de Lixo) -> 
+
+public class Aluno {
+	public int nota;
+
+	public Aluno(int nota){
+		this.nota = nota;
+	}
+}
+
+void -> Tipo de dado primitivo que diz que não retorna nenhum valor
+
+final/const(c) -> Fala que um valor não pode ser alterado
+
+static -> É um valor comum em todas as instancias da classe (voltar a falar disso depois)
+
+
+classe abstrata -> explicar 
+
+classe interface
